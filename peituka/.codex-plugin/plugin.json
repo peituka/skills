@@ -1,0 +1,44 @@
+{
+  "name": "peituka",
+  "version": "0.1.0",
+  "description": "Peituka visual skills: turn articles, scripts, and product briefs into publish-ready visuals (article headers, social covers, YouTube thumbnails, posters, slides) using the image generation you already have.",
+  "author": {
+    "name": "Peituka",
+    "url": "https://peituka.com"
+  },
+  "homepage": "https://peituka.com",
+  "repository": "https://github.com/peituka/agent-plugin.git",
+  "license": "MIT",
+  "keywords": [
+    "peituka",
+    "配图",
+    "image",
+    "thumbnail",
+    "cover",
+    "poster",
+    "article-visual",
+    "youtube-thumbnail",
+    "social-media",
+    "codex",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Peituka 配图卡",
+    "shortDescription": "Publish-ready visuals for articles, videos, and products — from Codex",
+    "longDescription": "Workflow skills that make your agent a visual art director: it reads your article or brief, plans the image slots, composes production-grade image prompts (composition, lighting, color, reserved text zones), generates with the image capability you already have, then visually inspects the results before delivering. Covers article headers, social covers, YouTube thumbnails, video end cards, product shots, ad creatives, posters, and slide visuals, in Chinese and English.",
+    "developerName": "Peituka",
+    "category": "Design",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://peituka.com",
+    "defaultPrompt": [
+      "给这篇文章配一张头图",
+      "Make a YouTube thumbnail for this video script",
+      "把这篇公众号文章需要的全部配图做出来",
+      "Design a 4:5 event poster with a title zone"
+    ],
+    "brandColor": "#5AA6FF",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
