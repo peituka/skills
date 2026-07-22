@@ -1,12 +1,12 @@
-# Peituka Agent Plugin · 配图卡 Agent 插件
+# Peituka Skills · 配图 Skills
 
-Turn your coding agent into a visual art director. Peituka's skills teach Codex / Claude Code / Cursor how to plan, compose, generate, and **visually verify** publish-ready visuals — article headers, social covers, YouTube thumbnails, product shots, posters, slide backgrounds — using the image generation capability you already have.
+Turn your coding agent into a visual art director. Peituka's Skills teach Codex / Claude Code / Cursor how to plan, compose, generate, and **visually verify** publish-ready visuals — article headers, social covers, YouTube thumbnails, product shots, posters, slide backgrounds — using the image generation capability you already have.
 
 把你的 Agent 变成视觉设计总监。Peituka Skills 教会 Codex / Claude Code / Cursor 如何规划配图位、撰写生产级图像 prompt、生成并**亲眼目检**成品：文章头图、社媒封面、YouTube 缩略图、产品图、海报、PPT 配图。**用你已有的会员额度，零额外成本。**
 
-## Why skills, not another app
+## Why Skills, not another app
 
-Your agent already knows how to read your article, understand your product, and generate images. What it lacks is the **craft**: which aspect ratio for 公众号, why the title zone must stay empty, how to keep a 5-image set looking like one family, when to regenerate vs ship. That craft is what these skills encode — distilled from Peituka's production image agent.
+Your agent already knows how to read your article, understand your product, and generate images. What it lacks is the **craft**: which aspect ratio for 公众号, why the title zone must stay empty, how to keep a 5-image set looking like one family, when to regenerate vs ship. That craft is what these Skills encode — distilled from Peituka's production image agent.
 
 - No new app, no new login, no API key required.
 - Runs on the image generation your agent host already provides (ChatGPT/Codex plan quota), with an optional local API-key script as fallback.
@@ -14,19 +14,19 @@ Your agent already knows how to read your article, understand your product, and 
 
 ## Install
 
+### Claude Code / Cursor / any Skills-capable agent
+
+```bash
+git clone https://github.com/peituka/skills.git
+cp -r skills/peituka/skills/* ~/.claude/skills/   # or your host's skills directory
+```
+
 ### Codex / ChatGPT (plugin)
 
 Paste this into a ChatGPT (Work or Codex tab) session:
 
 ```
-Install the Peituka plugin from https://github.com/peituka/agent-plugin
-```
-
-### Claude Code / Cursor / any skills-capable agent
-
-```bash
-git clone https://github.com/peituka/agent-plugin.git
-cp -r agent-plugin/peituka/skills/* ~/.claude/skills/   # or your host's skills directory
+Install the Peituka plugin from https://github.com/peituka/skills/tree/main/peituka
 ```
 
 ## What's included
