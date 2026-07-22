@@ -54,4 +54,6 @@ Everything above works with zero account. When you want shareable hosted URLs, e
 
 ## License
 
-MIT
+[AGPL-3.0](./LICENSE) — if you modify these Skills and offer them (or a derivative) to users over a network, you must publish the corresponding source of your version.
+
+如果你修改了这些 Skills 并通过网络向用户提供（或提供衍生服务），必须公开你那个版本的对应源码。
